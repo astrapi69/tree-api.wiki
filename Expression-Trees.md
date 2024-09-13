@@ -58,3 +58,7 @@ For example, to evaluate the expression tree for `a + b * c`:
 **Summary**:
 
 Expression trees provide a structured way to represent and evaluate mathematical expressions. Each node holds an operand or operator, and the structure of the tree reflects the precedence and association of operations. Traversing these trees in different ways yields different forms of the expression (infix, prefix, postfix), and they can be used for efficient evaluation and transformation of complex expressions.
+
+### Examples
+
+* [With BaseTreeNode](https://github.com/astrapi69/gen-tree/wiki/Examples#example-using-expression-tree-with-basetreenode)
