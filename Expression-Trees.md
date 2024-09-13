@@ -51,7 +51,7 @@ For example, to evaluate the expression tree for `a + b * c`:
 
 ## Use Cases of Expression Trees:
 
-1. `Compiler Design`: Expression trees are commonly used in compilers to represent expressions in abstract syntax trees (ASTs) and generate machine code.
+1. **Compiler Design**: Expression trees are commonly used in compilers to represent expressions in abstract syntax trees (ASTs) and generate machine code.
 2. **Expression Evaluation**: They are useful for evaluating mathematical expressions or generating expressions in different notations (infix, prefix, postfix).
 3. **Optimizing Expressions**: Expression trees allow easy manipulation and optimization of mathematical expressions by rearranging or simplifying nodes.
 
