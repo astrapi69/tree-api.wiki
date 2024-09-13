@@ -61,4 +61,4 @@ Expression trees provide a structured way to represent and evaluate mathematical
 
 ### Examples
 
-* [With BaseTreeNode](https://github.com/astrapi69/gen-tree/wiki/Examples#example-using-expression-tree-with-basetreenode)
+* [With BaseTreeNode](https://github.com/astrapi69/gen-tree/wiki/Examples#example-using-expression-tree-with-basetreenode) An example with BaseTreeNode from [gen-tree](https://github.com/astrapi69/gen-tree) repository that implements ITree
