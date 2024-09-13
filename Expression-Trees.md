@@ -4,15 +4,15 @@
 
 **Key Concepts of Expression Trees:**
 
-1. Internal Nodes: Represent operators (e.g., `+`, `-`, `*`, `/`)
-2. Leaf Nodes: Represent operands (e.g., numbers or variables)
-3. Hierarchy: The structure of the tree determines the order in which the expression is evaluated based on operator precedence
+1. **Internal Nodes**: Represent operators (e.g., `+`, `-`, `*`, `/`)
+2. **Leaf Nodes**: Represent operands (e.g., numbers or variables)
+3. **Hierarchy**: The structure of the tree determines the order in which the expression is evaluated based on operator precedence
 
 ## Types of Expressions:
 
-* Infix Expression: Operators are placed between operands. For example:` a + (b * c)`
-* Prefix Expression: Operators are placed before operands. For example:` + a * b c`
-* Postfix Expression: Operators are placed after operands. For example:` a b c * +`
+* **Infix Expression**: Operators are placed between operands. For example:` a + (b * c)`
+* **Prefix Expression**: Operators are placed before operands. For example:` + a * b c`
+* **Postfix Expression**: Operators are placed after operands. For example:` a b c * +`
 
 ## How Expression Trees Work:
 
